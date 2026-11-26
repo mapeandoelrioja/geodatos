@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "viñedos_centenarios-lapuebla_de_labarca",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-07,
+"features": [
+{"type":"Feature","properties":{"municipio":"Lapuebla de Labarca","ficha_1":"https://riojawine.com/es/vinedos/parcela-1004/","ficha_2":null,"ficha_3":null},"geometry":{"type":"MultiPolygon","coordinates":[[[[-2.5709454,42.4991187],[-2.5715308,42.4989003],[-2.5715565,42.4988907],[-2.5715569,42.4988911],[-2.5717245,42.4990606],[-2.5717171,42.4990829],[-2.5716571,42.4991446],[-2.5711438,42.4993357],[-2.5710051,42.4993673],[-2.5710017,42.4993682],[-2.5709485,42.4992322],[-2.5709454,42.4991187]]]]}}
+]
+}
