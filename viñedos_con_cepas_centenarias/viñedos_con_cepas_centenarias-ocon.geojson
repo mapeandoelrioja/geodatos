@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "viñedos_con_cepas_centenarias-ocon",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-07,
+"features": [
+{"type":"Feature","properties":{"municipio":"Ocón","ficha_1":"<a href=\\\"https://riojawine.com/es/vinedos/parcela-60-2/\\\" target=?_blank?>Ficha_CR DOCaRioja</a>","ficha_2":null,"ficha_3":null,"ficha_4":null},"geometry":{"type":"MultiPolygon","coordinates":[[[[-2.2289424,42.3239194],[-2.2290267,42.3239465],[-2.2291333,42.3239807],[-2.2289742,42.3247498],[-2.2289213,42.3250057],[-2.22892,42.3250056],[-2.2289086,42.3250051],[-2.2287122,42.3249966],[-2.2286449,42.3249665],[-2.2286583,42.324912],[-2.2288128,42.3242845],[-2.2288594,42.3240954],[-2.2289221,42.3239624],[-2.2289285,42.3239487],[-2.22894,42.3239244],[-2.2289424,42.3239194]]]]}}
+]
+}

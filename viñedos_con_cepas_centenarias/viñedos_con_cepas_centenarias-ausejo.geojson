@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "viñedos_con_cepas_centenarias-ausejo",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-07,
+"features": [
+{"type":"Feature","properties":{"municipio":"Ausejo","ficha_1":"<a href=\\\"https://riojawine.com/es/vinedos/parcela-165-2/\\\" target=?_blank?>Ficha_CR DOCaRioja</a>","ficha_2":null,"ficha_3":null,"ficha_4":null},"geometry":{"type":"MultiPolygon","coordinates":[[[[-2.1878136,42.3425385],[-2.1878375,42.342541],[-2.1879066,42.3425838],[-2.1880585,42.3426923],[-2.1881954,42.3428163],[-2.1881413,42.3428292],[-2.1878782,42.3428962],[-2.1878384,42.34291],[-2.1877298,42.342936],[-2.1877131,42.3429359],[-2.1876945,42.3429267],[-2.1876546,42.3428799],[-2.1876375,42.3428524],[-2.1876117,42.3428394],[-2.1875881,42.3428248],[-2.1875723,42.3428172],[-2.1875609,42.3427534],[-2.1875438,42.3426834],[-2.1875279,42.3426349],[-2.1875433,42.3426039],[-2.1878136,42.3425385]]]]}}
+]
+}
