@@ -4,6 +4,6 @@
 "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
 "xy_coordinate_resolution": 1e-07,
 "features": [
-{"type":"Feature","properties":{"municipio":"Sotés","ficha_1":"<a href=\\\"https://riojawine.com/es/vinedos/parcela-298/\\\" target=?_blank?>Ficha_CR DOCaRioja</a>","ficha_2":null,"ficha_3":null,"ficha_4":null},"geometry":{"type":"MultiPolygon","coordinates":[[[[-2.5943169,42.3984674],[-2.5944329,42.3985556],[-2.5935521,42.3990267],[-2.5934308,42.3989263],[-2.5934516,42.3989156],[-2.5943169,42.3984674]]]]}}
+{"type":"Feature","properties":{"municipio":"Sotés","ficha_1":"<a href=\"https://riojawine.com/es/vinedos/parcela-298/\" target=?_blank?>Ficha_CR DOCaRioja</a>","ficha_2":null,"ficha_3":null,"ficha_4":null},"geometry":{"type":"MultiPolygon","coordinates":[[[[-2.5943169,42.3984674],[-2.5944329,42.3985556],[-2.5935521,42.3990267],[-2.5934308,42.3989263],[-2.5934516,42.3989156],[-2.5943169,42.3984674]]]]}}
 ]
 }
